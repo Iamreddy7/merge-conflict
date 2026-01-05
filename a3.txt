@@ -1,6 +1,3 @@
 Hello
-<<<<<<< HEAD
 Shell
-=======
 Kubernetes
->>>>>>> feature-2
