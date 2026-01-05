@@ -1,2 +1,6 @@
 Hello
+<<<<<<< HEAD
 Kubernetes
+=======
+Shell
+>>>>>>> feature-1a
