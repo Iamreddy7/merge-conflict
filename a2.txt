@@ -1,6 +1,4 @@
 Hello
-<<<<<<< HEAD
 Linux
-=======
 Dockers
->>>>>>> feature-2
+
